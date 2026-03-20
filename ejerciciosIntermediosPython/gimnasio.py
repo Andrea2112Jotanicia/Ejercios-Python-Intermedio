@@ -6,6 +6,8 @@
 
 Pide la edad de una persona y muestra a que grupo pertenece.'''
 
+# Practica: if, elif, else.
+
 edad = int(input('¿Que edad posees? '))
 
 if edad < 12:
